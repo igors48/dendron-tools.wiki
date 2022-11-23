@@ -1,5 +1,3 @@
-Welcome to the dendron-tools wiki!
-
 ### if a branch will be just closed or will be merged
 - [ ] verify no uncommitted changes   
 - [ ] verify that all the needed tests are created (if the branch will be merged)  
