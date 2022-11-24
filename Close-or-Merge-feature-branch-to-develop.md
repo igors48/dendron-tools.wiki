@@ -13,6 +13,7 @@
 - [ ] switch to develop  
 - [ ] sync local develop with origin  
 - [ ] merge feature branch to develop   
+- [ ] update plugins & dependencies 
 - [ ] run tests  
 - [ ] sync local develop with origin  
 - [ ] verify that commits appear in develop origin     
